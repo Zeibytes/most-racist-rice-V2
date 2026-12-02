@@ -1,5 +1,4 @@
-    "spacing": 4,
-
+{
     "modules-left": [
         "custom/arch",
         "ext/workspaces",
