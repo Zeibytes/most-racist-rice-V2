@@ -75,7 +75,7 @@
     },
 
     "memory": {
-        "format": "Ram: {used}GiB"
+        "format": "Ram: {used:.2f}GiB"
     },
 
     "disk": {
