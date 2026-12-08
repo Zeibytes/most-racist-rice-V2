@@ -23,5 +23,5 @@ how to get the running cat script working on waybar:
 1, go to .config/waybar/scripts
 2. Find a file called "Waycat.ttf"
 3. copy or move that file to ~/.local/share/fonts
-4. run "fc-cache -f -v
+4. run "fc-cache -f -v"
 5. restart waybar
