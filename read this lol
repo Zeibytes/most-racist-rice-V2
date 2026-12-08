@@ -4,6 +4,10 @@ to install:
 2. put these files in .config
 3. if u wanna use my kitty config make sure to install fish shell first
 
+
+FONT:
+Iosevka Nerd Font
+
 programs:
 kitty (term) bind = SUPER + Q
 mango or hyprland (WM)
